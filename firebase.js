@@ -5,7 +5,7 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-aut
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
+  apiKey: "AIzaSyDOpuDieNvWZG4pD7aJI8VaVuSlDRTiWPo",
   authDomain: "simple-health-assistant.firebaseapp.com",
   projectId: "simple-health-assistant",
   storageBucket: "simple-health-assistant.firebasestorage.app",
